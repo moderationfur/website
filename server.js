@@ -4,14 +4,16 @@ const express = require('express');
 const app = express();
 
 
-app.get('/healthz', (req, res) => res.sendFile(path.join(__dirname, 'Health.html')));
- 
-app.get('/', (req, res) => {
-  res.type('text/plain').send('Temporary');
-});
+app.use((req, res, next) => {
+  if (req.hostname !== 'dashboard.moderationfur.xyz') return next();
 
-app.get('/ofac', (req, res) => {
-  res.type('text/plain').send('U.S. Department of the Treasury’s Office of Foreign Assets Control (“OFAC”)');
+  if (req.path === '/') {
+    return res.type('text/plain').send('Temporary');
+
+  if (req.path === '/ofac') {
+    return res.type('text/plain').send('U.S. Department of the Treasury’s Office of Foreign Assets Control (“OFAC”)');
+
+  next(); 
 });
 
 app.use((req, res, next) => {
