@@ -10,7 +10,7 @@ app.use((req, res, next) => {
   if (req.path === '/') {
     return res.type('text/plain').send('Temporary');
 
-  if (req.path === '/really??') {
+  if (req.path === '/really') {
     return res.type('text/plain').send('U.S. Department of the Treasury’s Office of Foreign Assets Control (“OFAC”)');
 
   next(); 
