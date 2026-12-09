@@ -17,10 +17,13 @@ app.use((req, res, next) => {
 });
 
 app.use((req, res, next) => {
-  if (req.hostname !== 'fuzzies.moderationfur.xyz') return next();
+  if (req.hostname !== 'redirect.moderationfur.xyz') return next();
 
   if (req.path === '/') {
-    return res.type('text/plain').send('Temporary');
+    return res.type('text/plain').send('i dont know why your here');
+
+  if (req.path === '/the-recruit') {
+    return res.redirect('https://www.lookmovie2.to/shows/play/1705787513-the-recruit-2022#S1-E1-204971'));
 
   next(); 
 });
