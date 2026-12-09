@@ -10,4 +10,8 @@ app.get('/', (req, res) => {
   res.type('text/plain').send('Temporary');
 });
 
+app.get('/ofac', (req, res) => {
+  res.type('text/plain').send('U.S. Department of the Treasury’s Office of Foreign Assets Control (“OFAC”)');
+});
+
 app.listen(process.env.PORT || 10000, () => console.log('The site has started succsessfully'));
