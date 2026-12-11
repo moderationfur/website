@@ -8,11 +8,11 @@ app.use((req, res, next) => {
   if (req.hostname !== 'ebus.moderationfur.xyz') return next();
 
   if (req.path === '/') {
-    return res.sendFile(path.join(__dirname, 'ebus.html')));
+    return res.sendFile(path.join(__dirname, 'ebus.html'));
     
 
   if (req.path === '/science10%2Flesson.archive=&sap90ewo3') {
-    return res.sendFile(path.join(__dirname, 'S10Initialproject.html')));
+    return res.sendFile(path.join(__dirname, 'S10Initialproject.html'));
 
   next(); 
 });
