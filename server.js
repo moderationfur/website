@@ -21,19 +21,19 @@ app.use((req, res, next) => {
   if (req.hostname !== 'redirect.moderationfur.xyz') return next();
 
   if (req.path === '/') {
-    return res.sendFile(path.join(__dirname, 'redirect.html')));
+    return res.sendFile(path.join(__dirname, 'redirect.html'));
 
   if (req.path === '/the-recruit') {
-    return res.redirect('https://www.lookmovie2.to/shows/play/1705787513-the-recruit-2022#S1-E1-204971'));
+    return res.redirect('https://www.lookmovie2.to/shows/play/1705787513-the-recruit-2022#S1-E1-204971');
 
   if (req.path === '/ebus%2Faol') {
-    return res.redirect('https://mail.aol.com/f/folders/1'));
+    return res.redirect('https://mail.aol.com/f/folders/1');
 
   if (req.path === '/ebus%2Fportal') {
-    return res.redirect('https://my.ebus.ca/studentportal/studentportal.php'));
+    return res.redirect('https://my.ebus.ca/studentportal/studentportal.php');
 
   if (req.path === '/ebus%2Fm365') {
-    return res.redirect('https://sd91can-my.sharepoint.com'));
+    return res.redirect('https://sd91can-my.sharepoint.com');
      
   next(); 
 };
