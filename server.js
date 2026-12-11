@@ -15,7 +15,7 @@ app.use((req, res, next) => {
     return res.sendFile(path.join(__dirname, 'S10Initialproject.html'));
 
   next(); 
-});
+};
 
 app.use((req, res, next) => {
   if (req.hostname !== 'redirect.moderationfur.xyz') return next();
@@ -36,6 +36,6 @@ app.use((req, res, next) => {
     return res.redirect('https://sd91can-my.sharepoint.com'));
      
   next(); 
-});
+};
 
 app.listen(process.env.PORT || 10000, () => console.log('The site has started succsessfully'));
