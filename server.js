@@ -5,7 +5,7 @@ const app = express();
 
 
 app.use((req, res, next) => {
-  if (req.hostname !== 'dashboard.moderationfur.xyz') return next();
+  if (req.hostname !== 'ebus.moderationfur.xyz') return next();
 
   if (req.path === '/') {
     return res.type('text/plain').send('Temporary');
